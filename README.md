@@ -24,4 +24,4 @@ Project 7 Chapter 16: Natural Language Processing<br>
 ## Link to the Project Notebooks <br>
 
 [Link to Project on Google](https://drive.google.com/drive/folders/1AGAJ3AAnvRkeWeTVtylyGS-fy2UJO8Qo)<br>
-[Featured project — SMS Spam Classification](https://colab.research.google.com/drive/1sJ5t3s5Om0Ua9brvjjxKXP9Ejio023)<br>
+[Featured project — SMS Spam Classification](https://colab.research.google.com/drive/1sJ5t3s5Om0Ua9brvjjxKxKXP9Ejio023)<br>
